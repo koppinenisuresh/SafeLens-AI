@@ -1,0 +1,11 @@
+{
+  "name": " SafeLens AI",
+  "description": "Privacy-first multimodal AI assistant with universal Q\u0026A, Tanglish understanding, textbook photo solver, and a Safe Photo Editor with 1-minute auto-delete protection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
